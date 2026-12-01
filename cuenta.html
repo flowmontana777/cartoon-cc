@@ -250,7 +250,7 @@
     $("welcomeName").textContent=name?"Hola, "+name:"Bienvenido a CARTOON CC";
     $("menuUserName").textContent=displayName;$("menuUserFull").textContent=displayName;
     $("profileBannerName").textContent=displayName.toUpperCase();
-    const initials=displayName.split(/\\s+/).filter(Boolean).slice(0,2).map(part=>Array.from(part)[0]||"").join("").toUpperCase();
+    const initials=displayName.split(/\s+/).filter(Boolean).slice(0,2).map(part=>Array.from(part)[0]||"").join("").toUpperCase();
     $("profileBannerAvatar").textContent=initials||"CC";
   }
   async function loadCustomerDashboard(user){
